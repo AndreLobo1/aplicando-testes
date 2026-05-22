@@ -1,0 +1,18 @@
+# Build
+bin/
+obj/
+
+# User-specific
+*.user
+*.rsuser
+*.suo
+
+# IDE
+.vs/
+.vscode/
+
+# OS
+.DS_Store
+
+# Test output
+TestResults/
